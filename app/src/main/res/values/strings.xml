@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PdfReader</string>
+    <string name="tab_reader">Đọc PDF</string>
+    <string name="tab_library">Thư viện</string>
+    <string name="tab_settings">Cài đặt</string>
+    <string name="action_pick_pdf">Chọn file PDF</string>
+    <string name="action_play">Đọc</string>
+    <string name="action_pause">Tạm dừng</string>
+    <string name="action_stop">Dừng</string>
+    <string name="action_prev_page">Trang trước</string>
+    <string name="action_next_page">Trang sau</string>
+    <string name="action_prev_sentence">Câu trước</string>
+    <string name="action_next_sentence">Câu sau</string>
+    <string name="action_ocr_page">Quét OCR lại</string>
+    <string name="action_open_tts_settings">Mở cài đặt giọng đọc</string>
+    <string name="empty_title">Chưa mở tài liệu PDF</string>
+    <string name="empty_subtitle">Chọn một file PDF từ bộ nhớ máy để đọc thành tiếng offline. Hỗ trợ cả PDF có chữ sẵn và bản scan (OCR).</string>
+    <string name="tts_missing_vi_title">Chưa có gói giọng Tiếng Việt</string>
+    <string name="tts_missing_vi_desc">Trên điện thoại Samsung, vào Cài đặt > Quản lý chung > Văn bản thành giọng nói > Công cụ ưu tiên (Google) > Cài đặt dữ liệu giọng nói > Tiếng Việt.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PdfReader",
+  "description": "Đọc PDF thành tiếng offline, hỗ trợ OCR cho bản scan trên Android",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
